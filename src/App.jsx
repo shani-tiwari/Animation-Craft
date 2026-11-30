@@ -1,13 +1,14 @@
-import QuadrantMenu from "./components/mine/MenuClick";
+import FlipCard from "./components/mine/FlipStrip";
 
 
 
 function App() {
   return (
     <>
-      <main className="relative w-full h-screen bg-black flex gap-4 items-center justify-center overflow-hidden">
+      <main className="relative w-full h-fit bg-black  ">
 
-        <QuadrantMenu />
+        <FlipCard />
+        <div className="h-screen w-full"></div>
         {/* <svg  viewBox='0 0 350 130'>
           <defs>
 

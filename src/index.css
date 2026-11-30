@@ -13,4 +13,15 @@
     );
   }
 }
-}
+};
+
+  @theme {
+    --color-brand-100: var(--color-gray-100);
+    --color-brand-200: var(--color-gray-200);
+    --color-brand-300: var(--color-gray-300);
+    --color-brand-400: var(--color-gray-400);
+    --color-brand-500: var(--color-gray-500);
+    --color-brand-600: var(--color-gray-600);
+    --color-brand-700: var(--color-gray-700);
+    --color-brand-800: var(--color-gray-800);
+  }
