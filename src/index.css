@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
-
+/* ReviewSlider.jsx */
 @layer utilities {
-  @media(min-width: 600px){
+  @media(min-width: 600px){ 
     .mask-fade-edges {
       mask-image: linear-gradient(
         to right,
@@ -14,7 +14,7 @@
   }
 }
 };
-
+/* FlipStrip.jsx */
   @theme {
     --color-brand-100: var(--color-gray-100);
     --color-brand-200: var(--color-gray-200);

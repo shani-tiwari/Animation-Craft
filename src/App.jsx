@@ -1,4 +1,4 @@
-import FlipCard from "./components/mine/FlipStrip";
+import Carousel from "./components/awwards/WorksSlider";
 
 
 
@@ -7,7 +7,7 @@ function App() {
     <>
       <main className="relative w-full h-fit bg-black  ">
 
-        <FlipCard />
+        <Carousel />
         <div className="h-screen w-full"></div>
         {/* <svg  viewBox='0 0 350 130'>
           <defs>

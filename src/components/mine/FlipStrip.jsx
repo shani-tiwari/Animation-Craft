@@ -36,7 +36,7 @@ export default function FlipStrips() {
       const strips = gsap.utils.toArray(".strip");
 
       gsap.to(strips, {
-        rotateX: 180,
+        rotateX: 90, // 180
         ease: "none",
         stagger: 0.1,
         scrollTrigger: {
@@ -53,15 +53,14 @@ export default function FlipStrips() {
     <section ref={container} className="h-[200vh] relative">
       {/* sticky wrapper fills the screen and centers the strips */}
       <div className="h-screen flex items-center justify-center perspective-midrange">
-        <div className="flex flex-col transform-3d gap-0">
+        <div className="flex flex-col transform-3d">
           {FRONT_SHADES.map((front, i) => (
             <div key={i} className="strip relative w-64 h-8 transform-3d">
-              {/* Front face */}
-              <div className={`absolute inset-0 backface-hidden ${front}`} />
+                {/* Front face: pushed forward by half the strip's depth (h-8 = 32px, so 16px(1rem)) */}
+                <div className={`absolute inset-0 ${front} transform-[translateZ(1rem)]`} />
 
-              <div
-                className={`absolute inset-0 backface-hidden transform-[rotateX(180deg)] ${BACK_SHADES[i]}`}
-              />
+                {/* Bottom face: turned to face down, then pushed out by the same 16px */}
+                <div className={`absolute inset-0 ${BACK_SHADES[i]} transform-[rotateX(-90deg)_translateZ(1rem)]`} />
             </div>
           ))}
         </div>
@@ -71,6 +70,12 @@ export default function FlipStrips() {
 }
 
 /*
+{/* <div className={`absolute inset-0 backface-hidden ${front}`} />
+
+<div
+  className={`absolute inset-0 backface-hidden transform-[rotateX(180deg)] ${BACK_SHADES[i]}`}
+/>
+</div> 
   Global colour variable (Tailwind v4), in your main CSS file:
 
   @theme {
