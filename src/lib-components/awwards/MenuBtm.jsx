@@ -1,4 +1,4 @@
-/**
+/** Neavigation Panel
  * menu botton - open & close animation 
  * Nav items are boxes when closed and animates their width, height when opened
  * website - zzdp.nl 
@@ -45,6 +45,8 @@ const ITEMS = [
 
 // GSAP can't read a raw cubic-bezier string, so register it as a named ease
 const EASE = CustomEase.create("menuEase", EASE_CURVE);
+
+
 
 export default function MenuBtm() {
   const root = useRef(null);

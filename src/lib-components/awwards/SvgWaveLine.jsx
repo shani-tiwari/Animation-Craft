@@ -12,11 +12,11 @@ import gsap from "gsap";
 
   // Ripple shape
   rippleSizePercent: 80, // ripple length as % of svg width (10 = 70px of 700px)
-  wavesPerRipple: 1, // how many up/down waves inside one ripple (more = tighter waves)
-  amplitude: 4, // up/down movement in px (use 4 to 6)
+  wavesPerRipple: 4, // how many up/down waves inside one ripple (more = tighter waves)
+  amplitude: 6, // up/down movement in px (use 4 to 6)
 
   // Continuous flow
-  spawnAt: 0.5, // next ripple is born when the previous one has finished this fraction of its trip
+  spawnAt: 0.2, // next ripple is born when the previous one has finished this fraction of its trip
   //               0.5 = at 50% (2 ripples on screen), 0.25 = at 25% (4 ripples), 1 = next one starts when previous ends
 
   // Smooth blend in / out (removes the jerk when a ripple appears or ends)
@@ -26,11 +26,11 @@ import gsap from "gsap";
   fadeOutEase: "sine.inOut", // any GSAP ease for the shrink
 
   // Motion
-  direction: 1, // 1 = ripples are born at left end and travel right, 0 = born at right end and travel left
+  direction: 1, // 1 = at left and travel right, 0 = at right and travel left
   duration: 5, // seconds for ONE ripple to travel end to end
   ease: "none", // any GSAP ease: "none", "sine.inOut", "power1.inOut"...
-  phaseSpeed: 1, // how fast the waves move inside a ripple (1 = same speed as ripple, higher = crests run forward faster)
-  delay: 0, // seconds before the first ripple
+  phaseSpeed: 1.2, // how fast the waves move inside a ripple (1 = same speed as ripple, higher = crests run forward faster)
+  delay: 0.5, // seconds before the first ripple
 
   // Line style
   stroke: "#ffffff",
@@ -155,22 +155,65 @@ export default function RippleLine({ config = {}, className = "" }) {
   ]);
 
   return (
-    <svg
-      width={width}
-      height={height}
-      viewBox={`0 0 ${width} ${height}`}
-      className={`overflow-visible ${className}`}
-      aria-hidden="true"
-    >
-      <path
-        ref={pathRef}
-        fill="none"
-        stroke={stroke}
-        strokeWidth={strokeWidth}
-        strokeLinecap="round"
-        strokeLinejoin="round"
-      />
-    </svg>
+    <section className="w-full h-screen  flex  items-center justify-center">
+
+      <svg
+        width={width}
+        height={height}
+        viewBox={`0 0 ${width} ${height}`}
+        className={`overflow-visible ${className}`}
+        aria-hidden="true"
+      >
+        <path
+          ref={pathRef}
+          fill="none"
+          stroke={stroke}
+          strokeWidth={strokeWidth}
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </svg>
+    </section>
   );
-}
+};
+
+
+/**
+ * Preset 1
+ * 
+ const RIPPLE_CONFIG = {
+  // SVG size (px)
+  width: 700,
+  height: 2,
+
+  // Line points (equally spaced, fixed in place – only their Y moves)
+  pointCount: 350, // more points = smoother wave
+
+  // Ripple shape
+  rippleSizePercent: 80, // ripple length as % of svg width (10 = 70px of 700px)
+  wavesPerRipple: 4, // how many up/down waves inside one ripple (more = tighter waves)
+  amplitude: 6, // up/down movement in px (use 4 to 6)
+
+  // Continuous flow
+  spawnAt: 0.2, // next ripple is born when the previous one has finished this fraction of its trip
+  //               0.5 = at 50% (2 ripples on screen), 0.25 = at 25% (4 ripples), 1 = next one starts when previous ends
+
+  // Smooth blend in / out (removes the jerk when a ripple appears or ends)
+  fadeInPercent: 20, // % of the ripple's trip used to grow from flat to full height (0 = no fade)
+  fadeInEase: "sine.inOut", // any GSAP ease for the grow
+  fadeOutPercent: 20, // % of the ripple's trip used to shrink back to flat at the end (0 = no fade)
+  fadeOutEase: "sine.inOut", // any GSAP ease for the shrink
+
+  // Motion
+  direction: 1, // 1 = at left and travel right, 0 = at right and travel left
+  duration: 5, // seconds for ONE ripple to travel end to end
+  ease: "none", // any GSAP ease: "none", "sine.inOut", "power1.inOut"...
+  phaseSpeed: 1.2, // how fast the waves move inside a ripple (1 = same speed as ripple, higher = crests run forward faster)
+  delay: 0.5, // seconds before the first ripple
+
+  // Line style
+  stroke: "#ffffff",
+  strokeWidth: 1,
+};
+ */
  

@@ -1,5 +1,7 @@
-/**
- * series of cards  - animate height from left 0 and completes at right -100%
+/** Awwards ispire
+ * series of cards  - animate height by clipPath
+ *  from left 0 to right -100%
+ *  height fro 10-20% to 100%
  */
 
 

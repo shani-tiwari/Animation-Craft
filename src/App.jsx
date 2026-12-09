@@ -1,4 +1,4 @@
-import Carousel from "./components/awwards/WorksSlider";
+import RaceUnderline from "./lib-components/basic/RaceUnderline";
 
 
 
@@ -7,8 +7,8 @@ function App() {
     <>
       <main className="relative w-full h-fit bg-black  ">
 
-        <Carousel />
-        <div className="h-screen w-full"></div>
+        <RaceUnderline />
+        {/* <div className="h-screen w-full"></div> */}
         {/* <svg  viewBox='0 0 350 130'>
           <defs>
 
@@ -41,8 +41,6 @@ function App() {
                  filter='url(#material)' fill='url(#stripe)'/>
               </g>
         </svg> */}
-
-
      
     </main>
     </>
