@@ -112,7 +112,7 @@ export default function Splash(){
     };
 
     return(
-        <div className="px-12 py-4 bg-amber-100 flex items-center justify-center rounded-md border border-white/60">
+        <div className="h-screen px-12 py-4 bg-amber-100 flex items-center justify-center rounded-md border border-white/60">
 
             <p ref={ref} onMouseEnter={() => triggerBurst()} className=" text-4xl font-bold cursor-pointer">Shani Develops</p>
 

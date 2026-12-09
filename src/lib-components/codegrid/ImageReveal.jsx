@@ -28,7 +28,7 @@ export default function ImageReveal(){
                 scrollTrigger: {
                     trigger: container,
                     start: "top bottom",
-                    end: "top 30%",
+                    end: "top 10%",
                     scrub: true,
                 },
             });
@@ -59,37 +59,30 @@ export default function ImageReveal(){
             <div className="intro h-screen w-full bg-slate-700"></div>
 
             <div className=" w-full h-full">
-                {
-                    [1,2,3,4].map((img, i) => {
-                        return (
-                            <div className="images h-screen w-full flex items-center justify-center relative" key={i}> 
-                                {
-                                    Array.from({length: strips}).map((_,idx) => { 
-
-                                        const stripWidth = 100 / strips;
-                                        const hideLeft = idx * stripWidth;
-                                        const hideRight = 100 - hideLeft;
-
-                                        return (
-                                            <img 
-                                             className="strip w-2/3 h-2/3 object-cover absolute top-0 left-0" 
-                                             src={`/images/trail/${img}.jpg`} 
-                                             alt="img" 
-                                             style={{
-                                                clipPath: `inset(0% ${hideRight}% 0% ${hideLeft}%)`,
-                                                zIndex: strips - idx
-                                             }}
-                                            />
-                                        )
-                                    })
-                                }
-                            </div>
-                        )
-                    })
-                }
+                <div className="images h-fit w-full flex items-center justify-center relative "> 
+                    <div className="image-container relative w-200 h-120">
+                        {
+                            Array.from({length: strips}).map((_,idx) => {
+                                const stripWidth = 100 / strips;
+                                const hideLeft = idx * stripWidth;
+                                const hideRight = 100 - hideLeft
+                                return (
+                                    <img 
+                                    className="strip size-full object-cover absolute top-0 left-0" 
+                                    src={`/images/trail/1.jpg`} 
+                                    alt="img" 
+                                    style={{
+                                        clipPath: `inset(0% ${hideRight}% 0% ${hideLeft}%)`,
+                                        zIndex: strips - idx
+                                    }}
+                                    />
+                                )
+                            })
+                        }
+                    </div>
+                </div>
             </div>
-
-            <div className="outro h-screen w-full bg-slate-700"></div>
+            <div className="intro h-[30vh] w-full bg-slate-700"></div>
 
         </section>
     )

@@ -5,7 +5,7 @@ export default function CustomSVG() {
   return (
 
     // my design and animation 
-    <div className=" relative  w-[50vw] ">
+    <div className=" relative  w-[50vw] bg-white">
         <svg 
          className=" absolute top-2 -left-[0.2px] rotate-180 "  
          viewBox="0 0 300 70" 

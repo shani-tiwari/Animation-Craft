@@ -1,3 +1,4 @@
+// apne kaam aayega
 import React, { useEffect, useState } from "react";
 // eslint-disable-next-line no-unused-vars
 import { motion } from "motion/react";
@@ -61,7 +62,7 @@ const Typewrite = ({ examples }) => {
     }, SWAP_DELAY_IN_MS);
 
     return () => clearInterval(intervalId);
-  }, []);
+  });
 
   return (
     <p className="mb-2.5 text-sm font-light uppercase">

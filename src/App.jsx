@@ -1,13 +1,13 @@
-import RaceUnderline from "./lib-components/basic/RaceUnderline";
+import Line from "./components/mine/svg/Line";
 
 
 
 function App() {
   return (
     <>
-      <main className="relative w-full h-fit bg-black  ">
+      <main className="relative w-full h-[200vh] bg-black  ">
 
-        <RaceUnderline />
+        <Line />
         {/* <div className="h-screen w-full"></div> */}
         {/* <svg  viewBox='0 0 350 130'>
           <defs>
@@ -46,7 +46,7 @@ function App() {
     </>
   );
 }
-
+ 
 export default App;
 
 

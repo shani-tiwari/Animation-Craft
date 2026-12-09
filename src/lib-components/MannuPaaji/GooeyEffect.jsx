@@ -36,7 +36,7 @@ export default function GooeyEffect() {
     }, [isExpanded])
 
   return (
-    <div className="relative flex items-center justify-center ">
+    <div className="relative flex items-center justify-center h-screen bg-white">
 
       {/* gooey effect component */}
       <SVGFilter />

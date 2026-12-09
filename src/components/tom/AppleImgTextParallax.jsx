@@ -14,16 +14,18 @@ export default function AppleImgTextParallax(){
     
 
     return(
-        <div className="relative h-[130vh]">
-           <Image/>
-           
-            {/* Text */}
-            <div ref={textRef} className="absolute top-0 left-0 w-full text-center h-screen flex justify-center items-center ">
-                <motion.p style={{y: yText, opacity}} className="text-8xl font-bold text-black ">
-                    Blossom Flowers
-                </motion.p>
-            </div>
-        </div> 
+        <div className='relative w-full  h-[200vh]'>
+            <div className="relative h-[120vh]">
+            <Image/>
+            
+                {/* Text */}
+                <div ref={textRef} className="absolute top-0 left-0 w-full text-center h-screen flex justify-center items-center ">
+                    <motion.p style={{y: yText, opacity}} className="text-8xl font-bold text-black ">
+                        Blossom Flowers
+                    </motion.p>
+                </div>
+            </div> 
+        </div>
     );
 };
 

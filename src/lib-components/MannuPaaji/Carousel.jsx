@@ -4,6 +4,10 @@
 import {AnimatePresence, motion} from 'motion/react'
 import { useState } from 'react'
 
+
+
+
+
 const CardsData = [
     {
         title : "CAPTAIN AMERICA",
@@ -29,10 +33,7 @@ const CardsData = [
         title : "THOR",
         img: "https://i.pinimg.com/736x/22/96/1e/22961efa0faa5b5211a23119ae269182.jpg"
     },
-]
-
-
-
+];
 
 export default function Carousel() {
 

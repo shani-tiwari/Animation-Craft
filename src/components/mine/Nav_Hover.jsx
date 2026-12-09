@@ -1,7 +1,8 @@
+// basic
 import { useState } from "react";
 
 
-// hovered one stays same while others opacity is decreased
+// hovered one, stays same while others opacity is decreased
 export default function Nav_Hover() {
 
   const navItems = ["Progress Indicator", "Browsing Tutorial", "Filter & Sorting", "Subscription & Paywall", "Creating account"];

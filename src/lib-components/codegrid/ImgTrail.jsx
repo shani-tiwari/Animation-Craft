@@ -20,7 +20,6 @@ const defaultConfig = {
 export default function ImgTrail({
     images,
     title = "The Spotlight Effect",
-    subtitle = "Move your cursor across the screen",
     customConfig = {},
 }) {
     const canvasRef = useRef(null);
@@ -242,16 +241,10 @@ export default function ImgTrail({
                 ref={canvasRef}
                 className="absolute inset-0 w-full h-full pointer-events-none"
             />
-            <div className="relative z-10 text-center pointer-events-none px-6">
-                <span className="inline-block text-xs uppercase tracking-[0.3em] text-neutral-400 mb-2 font-medium border border-neutral-800 bg-neutral-900/60 backdrop-blur-md px-3 py-1 rounded-full">
-                    Interactive Grid
-                </span>
+            <div className="relative z-10 text-center pointer-events-none px-6">           
                 <h1 className="text-4xl md:text-6xl font-extrabold text-transparent bg-clip-text bg-linear-to-b from-white via-neutral-200 to-neutral-500 tracking-tight">
                     {title}
                 </h1>
-                <p className="mt-3 text-sm md:text-base text-neutral-400 max-w-md mx-auto">
-                    {subtitle}
-                </p>
             </div>
         </section>
     );

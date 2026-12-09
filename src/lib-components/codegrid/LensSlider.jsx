@@ -8,7 +8,7 @@ const config = {
   slideCount: 6,
   slideMoveDist: 1, // viewport heights of scroll used to move to the next slide
   slideHoldDist: 0.25, // viewport heights of scroll the slide "rests" for
-  slideEase: "power2.inOut",
+  slideEase: "power1.in",
   imageAspectRatio: 0.75,
   thumbnailScale: 0.35,
   thumbnailGap: 12,

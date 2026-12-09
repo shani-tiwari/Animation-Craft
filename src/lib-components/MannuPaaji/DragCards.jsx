@@ -53,7 +53,7 @@ const StackedCard = ({item,idx,total,onSendBack}) =>{
                 onSendBack()
                 animate(x, 0, stack_transition);                         /* make sure to import it */
             }}
-            className="absolute inset-0 rounded-[20px] overflow-hidden"
+            className="absolute inset-0 rounded-[20px] overflow-hidden cursor-grab"
             animate={{y: `${-idx * 5}%`, scale: 1 - idx * 0.05}}        /* -idx(up) +idx(down)  */
             style={{ zIndex: total - idx, rotate, x }}                  /* on top of each other */
             transition={stack_transition}

@@ -1,3 +1,4 @@
+// kaam baaki, if in corner, open on every click where possible
 import { useState, useRef, useEffect } from "react";
 
 

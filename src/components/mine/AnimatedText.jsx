@@ -1,3 +1,6 @@
+// text appearing animation
+// apne kaam aayega
+
 // eslint-disable-next-line no-unused-vars
 import { motion, stagger, useAnimate } from "motion/react";
 import { useEffect } from "react";

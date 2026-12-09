@@ -15,10 +15,10 @@ export default function ImgParallax(){
     });
 
     // i need keep changing values with scroll to change image object position
-    const objectPosition = useTransform(scrollYProgress, [0, 1], ["50% 10%", "50% 90%"]);
+    const objectPosition = useTransform(scrollYProgress, [0, 1], ["50% 0%", "50% 100%"]);
 
     return(
-        <div className="h-[300vh] overflow-hidden flex items-center justify-center w-full bg-black/40">
+        <div className="h-[200vh] overflow-hidden flex items-center justify-center w-full bg-black/40">
             <div className='w-96 h-96  sticky top-40'>
                 <motion.img ref={imgRef} style={{
                     objectPosition: objectPosition

@@ -1,3 +1,5 @@
+// website mai kaam aayega, apne
+
 // eslint-disable-next-line no-unused-vars
 import {motion, useScroll, useMotionValueEvent} from 'motion/react';
 import { useState } from 'react';
