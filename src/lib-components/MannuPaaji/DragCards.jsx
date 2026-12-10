@@ -40,7 +40,9 @@ const StackedCard = ({item,idx,total,onSendBack}) =>{
 
     const stack_transition = {type: 'spring', stiffness: 380, damping: 32};
     const x = useMotionValue(0);
-    const rotate = useTransform(x, [-150, 150], [-12, 12]);
+    const rotate = useTransform(x, [-150, 150], [-30, 30]);
+    const opacity = useTransform(x, [-150, 0, 150], [0.3, 1, 0]);
+
     const isTop = idx === 0;
 
     return (
@@ -53,16 +55,16 @@ const StackedCard = ({item,idx,total,onSendBack}) =>{
                 onSendBack()
                 animate(x, 0, stack_transition);                         /* make sure to import it */
             }}
-            className="absolute inset-0 rounded-[20px] overflow-hidden cursor-grab"
+            className="absolute inset-0 cursor-grab"
             animate={{y: `${-idx * 5}%`, scale: 1 - idx * 0.05}}        /* -idx(up) +idx(down)  */
-            style={{ zIndex: total - idx, rotate, x }}                  /* on top of each other */
+            style={{ zIndex: total - idx, opacity , rotate, x }}                  /* on top of each other */
             transition={stack_transition}
-        >
+            >
             <img 
                 src={item.img}
                 alt={item.title}
                 /* drag - started working after `select, pointer` properties added on img */
-                className="w-full h-full object-cover select-none pointer-events-none"
+                className="w-full h-full object-cover select-none pointer-events-none rounded-xl"
             />
             
         </motion.div>

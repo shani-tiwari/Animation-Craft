@@ -1,9 +1,3 @@
-.ai-glow-mask{
-    -webkit-mask-image: radial-gradient(ellipse 100% 100% at 50% 50%, transparent 20%, black 100%);
-    mask-image: radial-gradient(ellipse 100% 100% at 50% 50%, transparent 20%, black 100%);
-};
-
-
 .hoverText{
     transition: 0.7s font-weight, 0.5s color;
 }

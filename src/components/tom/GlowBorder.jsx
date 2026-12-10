@@ -1,3 +1,5 @@
+// apne kaam aayega
+
 // eslint-disable-next-line no-unused-vars
 import { motion, useMotionTemplate, useMotionValue } from "motion/react";
 import { useEffect } from "react";
@@ -16,7 +18,7 @@ export default function GlowBorder(){
             ease: "linear"
         });
     }, [duration, turn]);
-    const gradient = useMotionTemplate`conic-gradient(from ${turn}turn, transparent 0%, #78f047 10%, #08fb 20%, #4fffee 30%, transparent 40%)`;
+    const gradient = useMotionTemplate`conic-gradient(from ${turn}turn, transparent 0%, #fff 10%, #fff 20%, #fff 30%, transparent 40%)`;
 
     return (
         <motion.div 
@@ -25,6 +27,7 @@ export default function GlowBorder(){
             }}
             className="relative w-80 h-50 bg-zinc-400 rounded-lg p-0.5 overflow-hidden"
         > 
+        <style>{css}</style>
             <div className="w-full h-full rounded-[inherit] bg-zinc-600 flex items-center justify-center">
                 <span className="text-white font-medium text-sm">Hey</span>
             </div>
@@ -34,9 +37,9 @@ export default function GlowBorder(){
 };
 
 
-/**
+const css = `
 .ai-glow-mask{
     -webkit-mask-image: radial-gradient(ellipse 100% 100% at 50% 50%, transparent 20%, black 100%);
     mask-image: radial-gradient(ellipse 100% 100% at 50% 50%, transparent 20%, black 100%);
 }
- */
+`;

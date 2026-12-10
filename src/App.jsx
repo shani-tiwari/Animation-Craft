@@ -1,13 +1,13 @@
-import Line from "./components/mine/svg/Line";
+import ParallaxCards from "./lib-components/mine/ParallaxCards";
 
 
 
 function App() {
   return (
     <>
-      <main className="relative w-full h-[200vh] bg-black  ">
+      <main className="relative w-full h-[200vh] bg-black  overflow-hidden">
 
-        <Line />
+        <ParallaxCards />
         {/* <div className="h-screen w-full"></div> */}
         {/* <svg  viewBox='0 0 350 130'>
           <defs>

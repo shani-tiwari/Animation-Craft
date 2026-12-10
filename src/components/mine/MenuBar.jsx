@@ -32,7 +32,7 @@ function MenuBar() {
             </button>
             <button
               className={cn(`${active ? "bottom-0 scale-100" : "-bottom-12 scale-50"} uppercase bg-black/80 text-white/70 z-99 
-                absolute right-0 text-base lg:text-lg px-4 py-[6px] group perspective-500 border-2 border-white/60 rounded-full cursor-pointer `)}
+                absolute right-0 text-base lg:text-lg px-4 py-1.5 group perspective-500 border-2 border-white/60 rounded-full cursor-pointer `)}
             >
               <span className="inline-block group-hover:-rotate-x-360 transform-3d transition-all duration-1000">Close</span>
             </button>
@@ -62,7 +62,7 @@ function MenuBar() {
               ease: [0.86, 0, 0.7, 1],
             }}
             className={cn(`${active && "border-2 border-white/20 shadow-xl/50 shadow-zinc-800"}
-              menu-bar absolute z-0 px-[24px] py-[12px] lg:px-[44px] lg:py-[22px] bg-green-500/20 rounded-3xl cursor-pointer `,
+              menu-bar absolute z-0 px-6 py-3 lg:px-11 lg:py-5.5 bg-green-500/20 rounded-3xl cursor-pointer `,
             )}
           >
             <motion.div 

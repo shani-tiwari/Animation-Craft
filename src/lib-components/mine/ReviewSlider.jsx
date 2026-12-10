@@ -1,13 +1,12 @@
-// kaam baaki
 
 import { useState, useRef, useEffect } from "react";
 // eslint-disable-next-line no-unused-vars
 import { motion } from "motion/react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { cn } from "../../lib/utils";
 
 /**
  * Button off when last card is at end on container - so no blank space should be in UI.
- * add mask blur - to show a blur effect
  * enable scrollbar for more better UX*
  */
 
@@ -86,6 +85,7 @@ export default function ReviewSlider() {
   const containerRef = useRef(null);
   const cardRef = useRef(null);
   const gap = 24;
+  const stop_at = 2;
 
   // Dynamically calculate card dimensions for responsive layout
   useEffect(() => {
@@ -104,12 +104,11 @@ export default function ReviewSlider() {
   };
 
   const handleNext = () => {
-    setActiveIndex((prev) => Math.min(REVIEWS.length - 1, prev + 1));
+    setActiveIndex((prev) => Math.min(REVIEWS.length - stop_at, prev + 1));
   };
 
   const isAtStart = activeIndex === 0;
-  const isAtEnd = activeIndex === REVIEWS.length - 1;
-
+  const isAtEnd = activeIndex === REVIEWS.length - stop_at;
 
   return (
     <div className="w-full max-w-6xl mx-auto sm:px-6 py-10 select-none">
@@ -208,7 +207,11 @@ export default function ReviewSlider() {
         </button>
 
         {/* cards count */}
-        <span className="text-neutral-400 text-sm">{activeIndex + 1}/{REVIEWS.length}</span>
+        <span className="relative flex gap-2 text-neutral-400 text-sm">
+          {Array.from({length:6}, (_, i) => i ).map(i => <span key={i}
+            className={cn(`h-2 rounded-full bg-black/40 transition-all duration-200`, activeIndex+1 === i ? 'w-8 bg-black/80' : activeIndex+2 === i+2 ? 'w-8 bg-black/80' : 'w-4')}> 
+          </span>)}
+        </span>
 
         <button
           onClick={handleNext}
