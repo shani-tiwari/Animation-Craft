@@ -1,11 +1,13 @@
 
-
-export default function badge(){
+/**
+ * @param {object} text
+ */
+export default function badge({text='PULL ME'}){
     return(
-        <section className="w-full h-screen">
-            <style>{css}</style>
-            <button class="pull-tab"><span class="tab-paper">PULL ME</span></button>
-        </section>
+      <section className="w-full h-screen">
+          <style>{css}</style>
+          <button class="pull-tab"><span class="tab-paper">{text}</span></button>
+      </section> 
     )
 };
 

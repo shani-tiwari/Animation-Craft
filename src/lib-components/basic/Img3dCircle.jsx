@@ -19,7 +19,7 @@ const artists = [
   { name: "Lina Park", role: "Artist", photo: "Qmf5Dt5XxvjeKCof2YN9E4HixwT3FwmfzNv32gfUJZdkGB" },
   { name: "Theo Castell", role: "Collector", photo: "QmXDg4D8dGdmRvZxohErNnycCDK39nHggzanRaxibacrxY" },
 ];
-
+ 
 function createCard(artist) {
   const card = document.createElement("canvas");
   card.width = 1200;
@@ -47,7 +47,7 @@ function createCard(artist) {
   photo.src = `https://assets.lummi.ai/assets/${artist.photo}?w=1120&h=1240&fit=crop&crop=faces`;
 
   return card;
-}
+};
 
 export default function Img3dCircle() {
 
@@ -276,7 +276,7 @@ export default function Img3dCircle() {
 
   return (
     <main
-      className="fixed inset-0 h-screen w-screen overflow-hidden"
+      className="relative h-[80vh] w-screen"
       style={{
         background: `
           radial-gradient(
@@ -294,7 +294,7 @@ export default function Img3dCircle() {
     >
       <canvas
         ref={canvasRef}
-        className="fixed inset-0 h-full w-full cursor-grab touch-none active:cursor-grabbing"
+        className=" h-[90vh] w-full cursor-grab touch-none active:cursor-grabbing"
       />
     </main>
   );

@@ -79,7 +79,7 @@ export default function SourTape(){
 
     }, {scope: ref})
     return(
-          <div ref={ref} className="w-full h-screen flex items-center justify-center bg-lime-600">
+          <div ref={ref} className="w-full h-96 flex items-center justify-center bg-lime-800">
             <style>{css}</style>
             <div className="panel z-7">
             <div className="sticker-box ">

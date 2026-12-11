@@ -5,10 +5,15 @@ import {AnimatePresence, motion} from 'motion/react'
 import { useState } from 'react'
 
 
-
-
-
 const CardsData = [
+    {
+        title : "CAPTAIN AMERICA",
+        img: "https://i.pinimg.com/736x/0e/f3/2b/0ef32ba41130c40d9dd94b1b495baae0.jpg"
+    },
+    {
+        title : "DEADPOOL",
+        img: "https://i.pinimg.com/736x/89/99/98/8999987b440ee7152fb05d4648fb5e5b.jpg"
+    },
     {
         title : "CAPTAIN AMERICA",
         img: "https://i.pinimg.com/736x/0e/f3/2b/0ef32ba41130c40d9dd94b1b495baae0.jpg"
@@ -40,28 +45,17 @@ export default function Carousel() {
     // gives an initial padding to content - which is removed when user scrolls
     // so, scroll is added to state - start scrolling from here only - else it will start from beginning
 
-    // const startEndPoints = "pl-[max(1rem,calc((100vw-72rem)/2+1rem))]" + 
-    //                        "pr-[max(1rem,calc((100vw-72rem)/2+1rem))]" + 
-    //                        "scroll-px-[max(1rem,calc((100vw-72rem)/2+1rem))]"
-    // ;
-
     const [open, setOpen] = useState(false);
     
-
   return (
-        <section className=" w-full  overflow-hidden  p-4">
-            <div className="max-w-6xl mx-auto px-22">
-                <h1 className="text-white/90 text-md mb-6 text-4xl tracking-tight">Who the f*** are they........ </h1>
-            </div>
+        <section className="w-full overflow-hidden p-4">
 
-            {/* container */}
-            {/* so we can have exit animation as well */}
             <AnimatePresence>
                 {
                     open && 
-                    <motion.div 
+                    <motion.div id='Overlay'
                       onClick={() => setOpen(prev => !prev)} 
-                      className='fixed inset-0 size-full bg-black/70 z-99 p-4 flex items-center backdrop-blur-md'
+                      className='fixed inset-0 size-full bg-black/70 z-99 flex items-center backdrop-blur-md'
                       initial={{opacity: 0}}
                       animate={{opacity: 1}}
                       exit={{opacity: 0, transition:{delay: 0.25}}}
@@ -69,7 +63,7 @@ export default function Carousel() {
                     >
                         <motion.div 
                           onClick={(e) => e.stopPropagation()} 
-                          className='w-[50%] mx-auto h-[80%] bg-white/20 flex items-center justify-center rounded-xl shadow-2xl shadow-black/30'
+                          className='w-[50%] mx-auto h-[80%]'
                           initial={{opacity: 0, scale: 0.9}}
                           animate={{opacity: 1, scale: 1}}
                           exit={{opacity: 0, scale: 0.9, transition: { duration: 0.4, delay: 0}}}
@@ -82,28 +76,20 @@ export default function Carousel() {
             </AnimatePresence>
 
             {/* images container */}
-            <div className={`pl-[max(1rem,calc((100vw-67rem)/2+1rem))] pr-[max(1rem,calc((100vw-67rem)/2+1rem))] 
+            {/* by 67, we get the desired padding we wanted to align with any heading text */}
+            <div className={`
+                px-[max(1rem,calc((100vw-67rem)/2+1rem))] 
                 scroll-px-[max(1rem,calc((100vw-67rem)/2+1rem))] 
-                overflow-x-auto flex gap-4 p-6 bg-amber-600/10  [scrollbar-width:none] text-white snap-x snap-mandatory relative`}>
-                {/* make 8 cards of same data */}
+                overflow-x-auto flex gap-4 p-8  [scrollbar-width:none] snap-x snap-mandatory relative`}>
                 {CardsData.map((item, idx) => (
                     <motion.div 
                         onClick={() => setOpen(prev => !prev)}
-                        initial={{opacity: 0, x: -50}}
+                        initial={{opacity: 0.5, x: -80}}
                         animate={{opacity: 1, x: 0}}
-                        transition={{duration: 0.5, delay: idx * 0.1}}
-                        whileHover={{
-                            scale: 1.02,
-                            transition:{type: "spring", stiffness: 200, damping: 30}
-                        }}
-                        className={` snap-start h-100 w-60 rounded-2xl shrink-0 relative overflow-hidden cursor-pointer`} key={idx}
+                        transition={{duration: 0.3, delay: idx * 0.05}}
+                        className={`snap-start h-100 w-60 rounded-2xl shrink-0 relative overflow-hidden cursor-pointer`} key={idx}
                     >
                         <img className="absolute inset-0 size-full object-cover" src={item.img} />
-                        <div className="absolute inset-0 h-fit z-10 flex flex-col gap-1 p-4 bg-black/40 backdrop-blur-xs">
-                            <h1 className="text-sm font-semibold tracking-tight"> 
-                                {item.title}
-                            </h1>
-                        </div> 
                     </motion.div>
                 ))}
             </div>
@@ -111,10 +97,3 @@ export default function Carousel() {
         </section>
   )
 };
-
-
-/** Learnings
- * img is a void element - can't have children 
- * scroll snap is used to snap the scroll to the nearest element
- * 
- */

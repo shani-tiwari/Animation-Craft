@@ -17,7 +17,7 @@ const scrollSensitivity = 0.003;
 
 
 
-export default function Carousel() {
+export default function WorksSlider() {
 
   const container = useRef(null);
   const track = useRef(null);
@@ -32,6 +32,31 @@ export default function Carousel() {
       gsap.quickSetter(card, "clipPath")
     );
 
+    // Calculate and apply clip-path
+    const updateClipPaths = () => {
+      const viewportWidth = window.innerWidth;
+
+      cards.forEach((card, i) => {
+        const rect = card.getBoundingClientRect();
+
+        const progress = gsap.utils.clamp(
+          0,
+          1,
+          rect.right / (viewportWidth + rect.width)
+        );
+
+        const height = gsap.utils.interpolate(
+          60,
+          100,
+          progress
+        );
+
+        setters[i](`inset(0% 0% ${100 - height}% 0%)`);
+      });
+    };
+    // Apply initial clip-path immediately (no animation)
+    updateClipPaths();
+
     // Create repeating timeline
     const tl = gsap.timeline({
       paused: true,
@@ -44,28 +69,7 @@ export default function Carousel() {
       ease: "none",
     });
 
-    tl.eventCallback("onUpdate", () => {
-      const viewportWidth = window.innerWidth;
-
-      cards.forEach((card, i) => {
-        const rect = card.getBoundingClientRect();
-
-        const progress = gsap.utils.clamp(
-          0,
-          1,
-          (rect.right) / (viewportWidth + rect.width)
-        );
-
-        const height = gsap.utils.interpolate(
-          60,
-          100,
-          progress
-        );
-
-        setters[i](`inset(0% 0% ${100 - height}% 0%)`);
-      });
-
-    });
+    tl.eventCallback("onUpdate", updateClipPaths);
 
     // Scroll controls timeline progress
     const observer = Observer.create({
@@ -98,7 +102,7 @@ export default function Carousel() {
   return (
     <section
       ref={container}
-      className="h-screen w-full bg-gray-300 overflow-hidden flex items-center"
+      className="h-[60vh] w-full bg-gray-300 overflow-hidden flex items-center"
     >
       <div ref={track} className="flex gap-1 w-max">
 
