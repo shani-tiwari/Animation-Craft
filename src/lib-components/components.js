@@ -5,7 +5,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Img 3d Circle",
@@ -13,7 +15,9 @@ export const components = [
     boxSize: "medium",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 1
   },
   {
     name: "Sour Tape",
@@ -21,7 +25,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 1
   },
   {
     name: "Split Letter Mask",
@@ -29,7 +35,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Svg Wave Line",
@@ -37,7 +45,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Gooey Effect",
@@ -45,7 +55,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Menu Button",
@@ -53,7 +65,9 @@ export const components = [
     boxSize: "medium",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Review Slider",
@@ -61,7 +75,9 @@ export const components = [
     boxSize: "medium",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Splash",
@@ -69,7 +85,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Drag Cards",
@@ -77,7 +95,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   // {
   //   name: "Drag To Close",
@@ -85,7 +105,8 @@ export const components = [
   //   boxSize: "small",
   //   scrollable: false,
   //   version: "old",
-  //   code: false
+  //   code: false,
+      //    
   // },
   // {
   //   name: "Expand Card",
@@ -93,7 +114,8 @@ export const components = [
   //   boxSize: "small",
   //   scrollable: false,
   //   version: "old",
-  //   code: false
+  //   code: false,
+//    
   // },
   {
     name: "Hover Tilt",
@@ -101,7 +123,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Img Trail",
@@ -109,7 +133,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Motion Button",
@@ -117,7 +143,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Parallax Cards",
@@ -125,7 +153,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Particle Trail",
@@ -133,7 +163,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Poke Effect",
@@ -141,7 +173,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Race Underline",
@@ -149,7 +183,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Shift Text Cursor",
@@ -157,7 +193,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Spotlight Border",
@@ -165,7 +203,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Sticker Trail",
@@ -173,7 +213,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Image Reveal",
@@ -181,7 +223,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Img Parallax",
@@ -189,7 +233,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Img Scale",
@@ -197,7 +243,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Lens Slider",
@@ -205,7 +253,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Page Fold",
@@ -213,7 +263,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Scroll Text",
@@ -221,7 +273,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   },
   {
     name: "Works Slider",
@@ -229,7 +283,9 @@ export const components = [
     boxSize: "small",
     scrollable: false,
     version: "old",
-    code: false
+    code: false,
+    reload: false, 
+    priority: 0
   }
 ]
 
