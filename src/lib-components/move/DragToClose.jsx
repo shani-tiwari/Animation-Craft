@@ -11,7 +11,7 @@ import {
 } from "motion/react";
 
 
-export const DragToClose = () => {
+export default function DragToClose () {
   const [open, setOpen] = useState(false);
   return (
     <div className="grid h-screen place-content-center bg-neutral-950">

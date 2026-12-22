@@ -35,7 +35,7 @@ export default function SplitLetterMask() {
 
     }, {scope: ref})
     return (
-        <div ref={ref} className="w-full h-screen flex items-center justify-center ">
+        <div ref={ref} className="w-full h-fit p-12 flex items-center justify-center ">
             <style>{css}</style>
             <p className=" text-9xl text-white letter">LetterMask</p>
         </div>

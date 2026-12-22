@@ -7,7 +7,7 @@ import { useRef } from "react";
 const COPY = "Lorem ipsum dolor sit amet consectetur adipisicing elit. Iste, tenetur.";
 
 
-export const ScrollText = () => {
+export default function ScrollText() {
 
     const container = useRef(null);
     const { scrollYProgress } = useScroll({

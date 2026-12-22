@@ -294,7 +294,7 @@ export default function Img3dCircle() {
     >
       <canvas
         ref={canvasRef}
-        className=" h-[90vh] w-full cursor-grab touch-none active:cursor-grabbing"
+        className=" h-full w-full cursor-grab touch-none active:cursor-grabbing"
       />
     </main>
   );

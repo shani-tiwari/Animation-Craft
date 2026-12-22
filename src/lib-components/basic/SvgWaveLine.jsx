@@ -155,7 +155,7 @@ export default function RippleLine({ config = {}, className = "" }) {
   ]);
 
   return (
-    <section className="w-full h-screen  flex  items-center justify-center">
+    <section className="w-full h-fit p-12 flex  items-center justify-center">
 
       <svg
         width={width}

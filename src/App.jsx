@@ -1,18 +1,17 @@
-import * as Comps from './lib-components/index.js'
-
+import * as Components  from './lib-components/index.js'
 
 
 
 
 export default function App() {
 
-  console.log('Comps')
-  console.log(Comps)
-
   return (
     <>
-      <main className="relative w-full h-[200vh] bg-black overflow-hidden">
-        <Comps.Img3dCircle/>
+      <main className="relative w-full h-fit bg-black overflow-hidden">
+        <Components.Img3dCircle/>
+        <Components.SourTape/>
+        <Components.SplitLetterMask/>
+        <Components.SvgWaveLine/>
       </main>
     </>
   );
