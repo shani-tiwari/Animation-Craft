@@ -2,26 +2,36 @@
 
 /* ReviewSlider.jsx */
 @layer utilities {
-  @media(min-width: 600px){ 
+  @media (min-width: 600px) {
     .mask-fade-edges {
       mask-image: linear-gradient(
         to right,
         transparent 0%,
         black 5%,
-      black 70%,
-      transparent 100%
-    );
+        black 70%,
+        transparent 100%
+      );
+    }
   }
 }
-};
 /* FlipStrip.jsx */
-  @theme {
-    --color-brand-100: var(--color-gray-100);
-    --color-brand-200: var(--color-gray-200);
-    --color-brand-300: var(--color-gray-300);
-    --color-brand-400: var(--color-gray-400);
-    --color-brand-500: var(--color-gray-500);
-    --color-brand-600: var(--color-gray-600);
-    --color-brand-700: var(--color-gray-700);
-    --color-brand-800: var(--color-gray-800);
-  }
+@theme {
+  --color-brand-100: var(--color-gray-100);
+  --color-brand-200: var(--color-gray-200);
+  --color-brand-300: var(--color-gray-300);
+  --color-brand-400: var(--color-gray-400);
+  --color-brand-500: var(--color-gray-500);
+  --color-brand-600: var(--color-gray-600);
+  --color-brand-700: var(--color-gray-700);
+  --color-brand-800: var(--color-gray-800);
+}
+/* border line size, reuse as padding in home */
+:root {
+  --size: 1rem;
+}
+@theme {
+  /* define color inside theme  --stone-400: #E5E5E5;  */
+  --line-size: var(--size);
+  --color-divider: var(--color-stone-400);
+  --color-border: var(--color-stone-400);
+};

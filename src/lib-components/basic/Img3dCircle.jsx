@@ -276,7 +276,7 @@ export default function Img3dCircle() {
 
   return (
     <main
-      className="relative h-[80vh] w-screen"
+      className="relative h-[80vh] w-screen scale-75"
       style={{
         background: `
           radial-gradient(
