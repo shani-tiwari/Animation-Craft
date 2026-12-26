@@ -24,4 +24,6 @@ dist-ssr
 *.sw?
 desktop.ini
 README.md
+Lenti
+*Lenticular.jsx
 

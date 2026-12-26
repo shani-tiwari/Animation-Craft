@@ -38,7 +38,7 @@ export default function FlipStrips() {
       const strips = gsap.utils.toArray(".strip");
 
       gsap.to(strips, {
-        rotateX: 90, // 180
+        rotateY: 90, // 180
         ease: "none",
         stagger: 0.1,
         scrollTrigger: {
@@ -59,7 +59,7 @@ export default function FlipStrips() {
           {FRONT_SHADES.map((front, i) => (
             <div key={i} className="strip relative w-64 h-8 transform-3d">
                 {/* Front face: pushed forward by half the strip's depth (h-8 = 32px, so 16px(1rem)) */}
-                <div className={`absolute inset-0 ${front} transform-[translateZ(1rem)]`} />
+                <div className={`absolute inset-0 ${front} transform-[translateZ(1rem)]`} > Shani </div>
 
                 {/* Bottom face: turned to face down, then pushed out by the same 16px */}
                 <div className={`absolute inset-0 ${BACK_SHADES[i]} transform-[rotateX(-90deg)_translateZ(1rem)]`} />
@@ -69,27 +69,4 @@ export default function FlipStrips() {
       </div>
     </section>
   );
-}
-
-/*
-{/* <div className={`absolute inset-0 backface-hidden ${front}`} />
-
-<div
-  className={`absolute inset-0 backface-hidden transform-[rotateX(180deg)] ${BACK_SHADES[i]}`}
-/>
-</div> 
-  Global colour variable (Tailwind v4), in your main CSS file:
-
-  @theme {
-    --color-brand-100: var(--color-purple-100);
-    --color-brand-200: var(--color-purple-200);
-    --color-brand-300: var(--color-purple-300);
-    --color-brand-400: var(--color-purple-400);
-    --color-brand-500: var(--color-purple-500);
-    --color-brand-600: var(--color-purple-600);
-    --color-brand-700: var(--color-purple-700);
-    --color-brand-800: var(--color-purple-800);
-  }
-
-  Change purple to any other Tailwind colour and every strip updates.
-*/
+};
