@@ -8,7 +8,7 @@ gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 export default function TextRounds() {
   const container = useRef(null);
-
+ 
     useGSAP(() => {
     const strips = gsap.utils.toArray(".strip");
 
