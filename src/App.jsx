@@ -1,6 +1,6 @@
 // import * as Components  from './lib-components/index.js'
 
-import Loopsi from "./components/mine/loopsi/Loopsi";
+import GhostText from "./components/mine/GhostText";
 
 
 
@@ -11,7 +11,7 @@ export default function App() {
   return (
     <>
       <main className="relative w-full h-fit bg-black ">
-        <Loopsi />
+        <GhostText />
         {/* <Components.Img3dCircle/>
         <Components.SourTape/>
         <Components.SplitLetterMask/>
